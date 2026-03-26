@@ -9,13 +9,13 @@ FIG_DIR = PROJECT_ROOT / "figures"
 DPI = 300
 FIG_FORMAT = "png"
 
-PRIMARY = "#1E7F8C"
-SECONDARY = "#8ECFE0"
-ACCENT = "#0E5363"
-INK = "#273744"
-MUTED = "#6B7D87"
-LIGHT_GREY = "#EEF1F3"
-LINE = "#D4DDE3"
+PRIMARY = "#1B6F7B"
+SECONDARY = "#B7DDE8"
+ACCENT = "#0E4753"
+INK = "#1F252B"
+MUTED = "#5D6D76"
+LIGHT_GREY = "#EEF2F4"
+LINE = "#95A8B3"
 
 
 def apply_style() -> None:
@@ -57,4 +57,3 @@ def save_fig(fig, name: str) -> Path:
     plt.close(fig)
     print(f"Saved: {path}")
     return path
-

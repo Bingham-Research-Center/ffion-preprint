@@ -6,7 +6,10 @@
 \LoadClass[twocolumn]{extarticle}
 
 \RequirePackage[T1]{fontenc}
-\RequirePackage[utf8]{inputenc}
+\RequirePackage{iftex}
+\ifPDFTeX
+    \RequirePackage[utf8]{inputenc}
+\fi
 \RequirePackage{etoolbox}
 \RequirePackage{geometry}
 \RequirePackage{graphicx}
@@ -31,8 +34,8 @@
 \RequirePackage{xurl}
 % Body serif choice. Alternatives that should stay portable across XeLaTeX/Overleaf:
 % \RequirePackage{tgbonum}
-% \RequirePackage{tgschola}
-\RequirePackage{tgtermes}
+% \RequirePackage{tgtermes}
+\RequirePackage{tgschola}
 \RequirePackage{tgheros}
 \RequirePackage{ffion-class/ffiontheme}
 \RequirePackage[colorlinks=true,allcolors=ffionprimary]{hyperref}
@@ -104,10 +107,11 @@
 
 \newcommand{\ffionabstractbox}{%
     \begin{tcolorbox}[
-        colback=ffionprimary!10,
-        colframe=ffionprimary!10,
-        boxrule=0pt,
+        colback=ffionprimary!7!white,
+        colframe=ffionaccent!80!ffionink,
+        boxrule=0.85pt,
         sharp corners,
+        leftrule=3pt,
         left=5pt,
         right=5pt,
         top=5pt,
@@ -131,7 +135,7 @@
     {\ifx\@email\undefined\else\hspace{0.6em}\textcolor{ffionaccent}{\bfseries E-mail: }\@email\fi\par}%
     {\ifx\@license\undefined\else\vskip3pt\@license\par\fi}%
     \vskip2pt
-    \textcolor{ffionline}{\rule{\textwidth}{0.3pt}}%
+    \textcolor{ffionline!85!ffionink}{\rule{\textwidth}{0.55pt}}%
 }
 
 \renewcommand{\@maketitle}{%
@@ -219,6 +223,8 @@
 }
 \captionsetup[table]{position=below}
 
+\setlength{\heavyrulewidth}{0.11em}
+\setlength{\lightrulewidth}{0.06em}
 \newcommand{\tabletext}[1]{{\setlength{\leftskip}{9pt}\fontsize{7}{9}\selectfont #1}}
 
 \endinput

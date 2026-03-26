@@ -7,5 +7,21 @@ The introduction can be less canonical than a meteorology methods paper. It can 
 This manuscript can lead with the communication challenge, then move into architecture and evaluation. That structure fits an AI-enabled decision-support paper better than forcing a classic ``data, method, results'' arc too early.
 \end{supportbox}
 
-\placeholder{Use this section for motivation, audience, related work, and the operational niche of the system.}
+\begin{table*}[t]
+    \centering
+    \caption{Example glossary table for a mixed manuscript of AI terms and mathematical notation.}
+    \label{tab:glossary}
+    \begin{tabularx}{\textwidth}{@{}ll>{\RaggedRight\arraybackslash}X@{}}
+        \toprule
+        Type & Token & Meaning \\
+        \midrule
+        Term & LLM & Large language model used to generate user-facing language under bounded instructions. \\
+        Term & RAG & Retrieval-augmented generation, in which external context is inserted into prompting before generation. \\
+        Symbol & $H$ & Information entropy, included here as a template example of a scalar uncertainty summary. \\
+        Symbol & $\Pi$ & Possibility measure over an event or category. \\
+        Symbol & $N_c$ & Conditional necessity, useful when discussing thresholded confidence. \\
+        \bottomrule
+    \end{tabularx}
+\end{table*}
 
+\placeholder{Use this section for motivation, audience, related work, and the operational niche of the system.}

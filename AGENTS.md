@@ -12,6 +12,7 @@ This repo is the source of truth for the Ffion manuscript scaffold and active wr
 
 ## Build
 - Primary local build: `latexmk -pdf main.tex`
+- Alternate local build: `latexmk -xelatex main.tex`
 - Manual sequence: `pdflatex main`, `bibtex main`, `pdflatex main`, `pdflatex main`
 - Output PDF: `main.pdf`
 
@@ -29,8 +30,9 @@ This repo is the source of truth for the Ffion manuscript scaffold and active wr
 - Preserve the lightweight custom class in `ffion-class/`; do not reintroduce the full Rho class stack unless explicitly requested.
 - Preserve the current teal/light-blue palette and grey figure-panel treatment unless there is a deliberate redesign.
 - Prefer editing section files and manuscript metadata over expanding class complexity.
-- The frozen template checkpoints are `template/frozen` and the annotated tag `ffion-scaffold-v1`.
-- Do not move `template/frozen` or retag `ffion-scaffold-v1` unless explicitly requested.
+- Keep figure-generation scripts in `scripts/` unless they become a reusable library large enough to justify a separate repo.
+- The latest frozen template checkpoints are `template/frozen` and the annotated tag `ffion-scaffold-v2`.
+- Older template tags are historical. Update `template/frozen` and mint a new versioned tag only when the scaffold itself changes deliberately.
 
 ## Cross-repo Pointers
 - Style and aesthetic reference: `../possibility-verif`

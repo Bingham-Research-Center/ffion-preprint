@@ -11,4 +11,7 @@
 *.run.xml
 *.synctex.gz
 *.toc
+*.xdv
+__pycache__/
+*.pyc
 main.pdf

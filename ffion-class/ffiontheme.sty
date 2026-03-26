@@ -4,15 +4,16 @@
 \RequirePackage{xcolor}
 \RequirePackage{tcolorbox}
 
-\definecolor{ffionprimary}{HTML}{1E7F8C}
-\definecolor{ffionsecondary}{HTML}{8ECFE0}
-\definecolor{ffionaccent}{HTML}{0E5363}
-\definecolor{ffionink}{HTML}{273744}
-\definecolor{ffionmuted}{HTML}{6B7D87}
-\definecolor{ffionfigurebg}{HTML}{EEF1F3}
-\definecolor{ffionline}{HTML}{D4DDE3}
-\definecolor{ffionpromptbg}{HTML}{F7F8F9}
-\definecolor{ffionpromptline}{HTML}{C8D4DB}
+\definecolor{ffionprimary}{HTML}{1B6F7B}
+\definecolor{ffionsecondary}{HTML}{B7DDE8}
+\definecolor{ffionaccent}{HTML}{0E4753}
+\definecolor{ffiontitletext}{HTML}{F3FAFC}
+\definecolor{ffionink}{HTML}{1F252B}
+\definecolor{ffionmuted}{HTML}{5D6D76}
+\definecolor{ffionfigurebg}{HTML}{EEF2F4}
+\definecolor{ffionline}{HTML}{95A8B3}
+\definecolor{ffionpromptbg}{HTML}{F7F9FA}
+\definecolor{ffionpromptline}{HTML}{A1B3BC}
 
 % Compatibility alias so older macros can be reused if needed.
 \colorlet{rhocolor}{ffionprimary}
@@ -20,49 +21,52 @@
 
 \tcbset{
     ffion/base/.style={
-        boxrule=0pt,
+        boxrule=0.85pt,
         sharp corners,
-        left=7pt,
-        right=7pt,
-        top=6pt,
-        bottom=6pt,
-        toprule=0pt,
-        bottomrule=0pt,
-        rightrule=0pt
+        left=8pt,
+        right=8pt,
+        top=7pt,
+        bottom=7pt,
+        colframe=ffionline,
+        fontupper=\color{ffionink},
+        before upper={\RaggedRight},
+        fonttitle=\sffamily\bfseries,
+        coltitle=ffiontitletext,
+        toptitle=3pt,
+        bottomtitle=3pt
     }
 }
 
 \newtcolorbox{ffionbox}[1][]{
     ffion/base,
-    colback=ffionprimary!10,
-    colframe=ffionprimary,
-    leftrule=2pt,
-    fonttitle=\sffamily\bfseries,
-    coltitle=ffionaccent,
+    colback=ffionprimary!7!white,
+    colframe=ffionaccent!80!ffionink,
+    leftrule=3pt,
+    colbacktitle=ffionaccent,
     title={#1}
 }
 
 \newtcolorbox{supportbox}[1][]{
     ffion/base,
-    colback=ffionsecondary!25,
-    colframe=ffionsecondary!70!ffionaccent,
-    leftrule=2pt,
-    fonttitle=\sffamily\bfseries,
-    coltitle=ffionaccent,
+    colback=ffionsecondary!20!white,
+    colframe=ffionprimary!70!ffionink,
+    leftrule=3pt,
+    colbacktitle=ffionprimary,
     title={#1}
 }
 
 \newtcolorbox{promptbox}[1][]{
     sharp corners,
-    boxrule=0.6pt,
+    boxrule=0.9pt,
     colback=ffionpromptbg,
     colframe=ffionpromptline,
-    left=7pt,
-    right=7pt,
+    colbacktitle=ffionink,
+    coltitle=ffiontitletext,
+    left=8pt,
+    right=8pt,
     top=6pt,
     bottom=6pt,
     fonttitle=\sffamily\bfseries,
-    coltitle=ffionaccent,
     fontupper=\ttfamily\small\color{ffionink},
     before upper={\raggedright},
     title={#1}
@@ -70,9 +74,9 @@
 
 \newtcolorbox{figurepanel}{
     sharp corners,
-    boxrule=0pt,
+    boxrule=0.9pt,
     colback=ffionfigurebg,
-    colframe=ffionfigurebg,
+    colframe=ffionline,
     left=8pt,
     right=8pt,
     top=8pt,
