@@ -29,7 +29,10 @@
 \RequirePackage{ragged2e}
 \RequirePackage{url}
 \RequirePackage{xurl}
-\RequirePackage{tgpagella}
+% Body serif choice. Alternatives that should stay portable across XeLaTeX/Overleaf:
+% \RequirePackage{tgbonum}
+% \RequirePackage{tgschola}
+\RequirePackage{tgtermes}
 \RequirePackage{tgheros}
 \RequirePackage{ffion-class/ffiontheme}
 \RequirePackage[colorlinks=true,allcolors=ffionprimary]{hyperref}
