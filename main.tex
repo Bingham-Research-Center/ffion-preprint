@@ -1,0 +1,57 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% --------------------------------------------------------
+% Ffion Manuscript Scaffold
+% Lean manuscript package adapted from the
+% visual style of ../possibility-verif.
+% --------------------------------------------------------
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass[10pt,letterpaper,twoside]{ffion-class/ffion}
+\input{preamble}
+
+\setbool{ffionabstract}{true}
+\setbool{corresinfo}{true}
+
+\journalname{Working manuscript derived from the Clyfar line of work}
+\title{Ffion, an AI risk communicator}
+
+\author[1]{John R.\ Lawson}
+
+\affil[1]{Bingham Research Center, Utah State University, Vernal, Utah, United States of America}
+
+\dates{Draft date: \today}
+
+\leadauthor{Lawson}
+\footinfo{Ffion manuscript scaffold}
+\smalltitle{\LaTeX\ preprint}
+\institution{Utah State University}
+\theday{\today}
+
+\corres{John R.\ Lawson}
+\email{john.lawson@usu.edu}
+\license{Lean single-language manuscript scaffold inspired by the Rho template, but simplified for this project.}
+
+\input{sections/00-abstract}
+
+\begin{document}
+    \maketitle
+    \thispagestyle{firststyle}
+
+    % Uncomment if you want a front-matter contents page.
+    % \setcounter{tocdepth}{2}
+    % \tableofcontents
+
+\input{sections/01-framing}
+\input{sections/02-introduction}
+\input{sections/03-system-architecture}
+\input{sections/04-communication-design}
+\input{sections/05-example-interactions}
+\input{sections/06-evaluation}
+\input{sections/07-discussion}
+\input{sections/08-conclusion}
+\input{sections/09-backmatter}
+
+\bibliographystyle{plainnat}
+\bibliography{paperpile}
+
+\end{document}

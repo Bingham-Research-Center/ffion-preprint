@@ -1,0 +1,24 @@
+% !TEX root = ../main.tex
+\section{System architecture}\label{sec:architecture}
+
+This section is a natural home for diagrams, information flow, retrieval or prompting boundaries, and the role of inherited \Clyfar{} components.
+
+\begin{figure}[t]
+    \begin{figurepanel}
+        \centering
+        \sffamily
+        \textbf{Architecture schematic placeholder}\par
+        \vspace{0.6em}
+        \small
+        Data and forecast context $\rightarrow$ prompt assembly $\rightarrow$ \Ffion{} response generation $\rightarrow$ user-facing risk message
+    \end{figurepanel}
+    \caption{Grey-backed figure panels work well for architecture schematics, flow charts, and screenshots. Replace the placeholder with a PNG or vector export later.}
+    \label{fig:architecture}
+\end{figure}
+
+\begin{ffionbox}[Design boundary]
+Describe which parts of the pipeline are deterministic, which are model-generated, and where guardrails or post-processing intervene before a message reaches a user.
+\end{ffionbox}
+
+\placeholder{Add architecture details, system boundaries, and implementation choices.}
+
