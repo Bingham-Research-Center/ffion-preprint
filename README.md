@@ -60,3 +60,4 @@ TEMPLATE-FROM-POSSIBILITY-VERIF.md
 - `paperpile.bib` is the single canonical bibliography source for `natbib`. Export it from Paperpile and commit updates rather than hand-editing `.bib` entries.
 - If a needed citation is not yet in `paperpile.bib`, use a `-MISSING` key in the manuscript and record it in `MISSING-REFS.md`.
 - `AGENTS.md` is the cold-start file for future AI agents working in this repo.
+- The frozen template checkpoints are the branch `template/frozen` and the tag `ffion-scaffold-v1`.

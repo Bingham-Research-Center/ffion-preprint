@@ -29,6 +29,8 @@ This repo is the source of truth for the Ffion manuscript scaffold and active wr
 - Preserve the lightweight custom class in `ffion-class/`; do not reintroduce the full Rho class stack unless explicitly requested.
 - Preserve the current teal/light-blue palette and grey figure-panel treatment unless there is a deliberate redesign.
 - Prefer editing section files and manuscript metadata over expanding class complexity.
+- The frozen template checkpoints are `template/frozen` and the annotated tag `ffion-scaffold-v1`.
+- Do not move `template/frozen` or retag `ffion-scaffold-v1` unless explicitly requested.
 
 ## Cross-repo Pointers
 - Style and aesthetic reference: `../possibility-verif`
@@ -39,4 +41,3 @@ This repo is the source of truth for the Ffion manuscript scaffold and active wr
 ## Working Rules
 - Use relative paths only in repo docs.
 - Keep manuscript claims synchronized with the relevant technical source repos when the paper starts carrying real implementation detail.
-
