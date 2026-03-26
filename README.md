@@ -30,6 +30,8 @@ pdflatex main
 main.tex
 preamble.tex
 paperpile.bib
+MISSING-REFS.md
+AGENTS.md
 ffion-class/
   ffion.cls
   ffiontheme.sty
@@ -55,3 +57,6 @@ TEMPLATE-FROM-POSSIBILITY-VERIF.md
 - Use PNG figures for consistency with the earlier project and to keep Overleaf/local builds uneventful.
 - The grey `figurepanel` environment is meant for architecture schematics, prompt screenshots, or small evaluation panels.
 - The section files are provisional. Rename or reorder them without touching the class.
+- `paperpile.bib` is the single canonical bibliography source for `natbib`. Export it from Paperpile and commit updates rather than hand-editing `.bib` entries.
+- If a needed citation is not yet in `paperpile.bib`, use a `-MISSING` key in the manuscript and record it in `MISSING-REFS.md`.
+- `AGENTS.md` is the cold-start file for future AI agents working in this repo.
